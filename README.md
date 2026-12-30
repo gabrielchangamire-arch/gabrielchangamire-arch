@@ -2,7 +2,7 @@
 
 CS at Bellevue College, B.S. expected December 2027. Interested in systems, software, and production/site reliability engineering.
 
-I track down slow and broken paths in systems software and land measured fixes upstream.
+I track down performance and reliability issues in systems software and contribute fixes upstream.
 
 **Merged upstream**
 
